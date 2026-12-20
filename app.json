@@ -1,0 +1,52 @@
+{
+  "expo": {
+    "name": "AeroNote",
+    "slug": "aeronote",
+    "scheme": "aeronote",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#000000",
+    "ios": {
+      "bundleIdentifier": "com.aeronote.app",
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "AeroNote memerlukan akses mikrofon untuk merekam rapat dan percakapan menjadi transkrip serta ringkasan.",
+        "UIBackgroundModes": [
+          "audio"
+        ]
+      }
+    },
+    "android": {
+      "package": "com.aeronote.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#000000",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "permissions": [
+        "RECORD_AUDIO",
+        "FOREGROUND_SERVICE",
+        "FOREGROUND_SERVICE_MICROPHONE",
+        "POST_NOTIFICATIONS"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-audio",
+        {
+          "microphonePermission": "AeroNote memerlukan akses mikrofon untuk merekam rapat dan percakapan menjadi transkrip serta ringkasan.",
+          "enableBackgroundRecording": true,
+          "recordAudioAndroid": true
+        }
+      ],
+      "expo-secure-store"
+    ]
+  }
+}
